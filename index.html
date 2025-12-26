@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Tasks</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-layout">
+        <div class="theme-switch-wrapper">
+            <button id="themeToggle" class="theme-toggle-btn">🌙 Switch Theme</button>
+        </div>
+
+        <div class="task-container">
+            <div class="header-section">
+                <h1>My Tasks</h1>
+                <p>Organize your day, achieve your goals</p>
+                
+                <div class="smart-dashboard">
+                    <div class="stat-card">
+                        <span id="totalCount">0</span>
+                        <small>Total</small>
+                    </div>
+                    <div class="stat-card">
+                        <span id="completedCount">0</span>
+                        <small>Completed</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-form">
+                <div class="field-stack">
+                    <input type="text" id="taskTitle" placeholder="What needs to be done?">
+                    <input type="text" id="taskDesc" placeholder="Add a description (optional)">
+                </div>
+
+                <div class="action-bar">
+                    <div class="selectors">
+                        <div class="input-box">
+                            <span>📅</span>
+                            <input type="date" id="taskDate">
+                        </div>
+                        <div class="input-box">
+                            <span>🕒</span>
+                            <input type="time" id="taskTime">
+                        </div>
+                    </div>
+                    <button class="primary-add-btn" id="addTaskBtn">+ Add Task</button>
+                </div>
+
+                <div id="taskList" class="task-display-area"></div>
+                
+                <div id="emptyState" class="empty-msg">
+                    No tasks yet. Add one to get started!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
